@@ -1,0 +1,14 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--c-secondary);
+}
+.logo:hover { color: var(--c-secondary); }
+.logo__word {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.logo--light,
+.logo--light:hover { color: #fff; }

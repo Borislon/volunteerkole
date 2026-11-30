@@ -1,0 +1,27 @@
+.ccard { position: relative; overflow: hidden; }
+.ccard__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: var(--tint, var(--c-primary-50));
+  color: var(--tint-ink, var(--c-primary));
+}
+.ccard__top--environment { --tint: #e3f3ea; --tint-ink: #14703f; }
+.ccard__top--education { --tint: #e4eefb; --tint-ink: #2b6cb0; }
+.ccard__top--social { --tint: #fdebd3; --tint-ink: #a05a05; }
+.ccard__top--animals { --tint: #f3e6f7; --tint-ink: #7a3f94; }
+.ccard__top--health { --tint: #fde4e2; --tint-ink: #b42318; }
+.ccard__top--culture { --tint: #fff2c4; --tint-ink: #7d6200; }
+.ccard__icon { display: inline-flex; }
+.ccard__cat { font-weight: 650; font-size: 0.9rem; margin-right: auto; }
+
+.ccard__body { padding: 20px; display: grid; gap: 14px; flex: 1; align-content: start; }
+.ccard__title { font-size: 1.15rem; line-height: 1.3; }
+.ccard__title a { color: var(--c-secondary); }
+.ccard__title a::after { content: ''; position: absolute; inset: 0; }
+.ccard__org { color: var(--c-muted); font-size: 0.9rem; margin-top: -10px; }
+.ccard__meta { display: grid; gap: 6px; color: var(--c-muted); font-size: 0.92rem; }
+.ccard__meta li { display: flex; align-items: center; gap: 8px; }
+.ccard__spots { display: grid; gap: 6px; margin-top: 4px; }
+.ccard__spots p { font-size: 0.85rem; color: var(--c-muted); font-weight: 500; }

@@ -1,0 +1,50 @@
+/* Дизайн токени на Volunteer – цветове, типография, форми */
+:root {
+  /* Основен цвят – дълбоко зелено */
+  --c-primary: #0e6b5c;
+  --c-primary-700: #0a5448;
+  --c-primary-200: #b9dcd3;
+  --c-primary-100: #d7ece6;
+  --c-primary-50: #eaf5f2;
+
+  /* Вторичен цвят – нощно синьо (текст и тъмни повърхности) */
+  --c-secondary: #12263a;
+  --c-secondary-700: #0c1a29;
+  --c-secondary-100: #e3e9f0;
+
+  /* Акцент – кехлибар */
+  --c-accent: #f5b134;
+  --c-accent-700: #a86a06;
+  --c-accent-100: #fde9b8;
+  --c-accent-50: #fef6e1;
+
+  /* Фон и повърхности */
+  --c-bg: #f4f7f6;
+  --c-surface: #ffffff;
+  --c-border: #dde5e3;
+  --c-border-strong: #c3cfcc;
+
+  /* Текст */
+  --c-text: #15232b;
+  --c-muted: #5a6b73;
+
+  /* Състояния */
+  --c-danger: #b42318;
+  --c-danger-50: #fdecea;
+  --c-success: #1e7a4f;
+  --c-success-50: #e3f4ea;
+
+  --font: 'Onest', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(18, 38, 58, 0.06);
+  --shadow-md: 0 10px 30px -12px rgba(18, 38, 58, 0.22);
+  --shadow-lg: 0 24px 60px -20px rgba(18, 38, 58, 0.35);
+
+  --header-h: 68px;
+  --container: 1160px;
+}

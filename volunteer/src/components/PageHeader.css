@@ -1,0 +1,11 @@
+.pagehead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.pagehead__title { font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -0.025em; }
+.pagehead__sub { color: var(--c-muted); margin-top: 6px; max-width: 60ch; }
+.pagehead__actions { display: flex; gap: 10px; flex-wrap: wrap; }

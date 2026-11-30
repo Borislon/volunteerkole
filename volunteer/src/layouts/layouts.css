@@ -1,0 +1,20 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.main { flex: 1; outline: none; }
+
+.dash {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+.main--dash { min-width: 0; }
+
+@media (max-width: 900px) {
+  .dash { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 20px; }
+}
